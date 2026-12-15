@@ -12,6 +12,9 @@ void reverse (char *message);
 
 int main(int argc, char *argv[]){
 
+  if(argc < 2)
+    return 0;
+
   reverse(argv[1]);
 
   printf("%s", argv[1]);
@@ -23,7 +26,12 @@ int main(int argc, char *argv[]){
 void reverse (char *message){
   char *p, *q; char temp;
   
-  p = message; q = message + strlen(message) - 1;
+  size_t len = strlen(message);
+
+  if(len < 2)
+    return;
+
+  p = message; q = message + len - 1;
 
   while(p < q){
     temp = *p;

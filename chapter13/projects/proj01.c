@@ -12,22 +12,26 @@
 #include <string.h>
 #include <ctype.h>
 
-void find_largest(char *smallest_word, char *largest_word, int n, char *word);
+void find_largest(char *smallest_word, char *largest_word, char *word);
 void read_word(char *a, int n);
 
 #define N 20
 
 int main (){
-  char word[N], smallest_word[N], largest_word[N];
+  char word[N + 1], smallest_word[N + 1], largest_word[N + 1];
 
   printf("Enter word: ");
   read_word(word,N);
 
+  strcpy(smallest_word,word);
+  strcpy(largest_word,word);
+
   while(strlen(word) != 4){
-    find_largest(smallest_word,largest_word,N,word);
+    find_largest(smallest_word,largest_word,word);
 
     printf("Enter word: ");
     read_word(word,N);
+    find_largest(smallest_word,largest_word,word);
   }
 
   printf("smallest word: %s \n",smallest_word);
@@ -55,13 +59,11 @@ void read_word(char *a, int n){
   *p = '\0';
 }
 
-void find_largest(char *smallest_word, char *largest_word, int n, char *word){
-  strcpy(smallest_word,"zzzzzzzzzzzzzz");
+void find_largest(char *smallest_word, char *largest_word, char *word){
 
   if(strcmp(word,smallest_word) < 0)
     strcpy(smallest_word,word);
-
-  if(strcmp(word,largest_word) > 0)
+  else if(strcmp(word,largest_word) > 0)
     strcpy(largest_word,word);
   
 }
