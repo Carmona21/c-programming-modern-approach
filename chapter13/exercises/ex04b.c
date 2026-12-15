@@ -25,7 +25,7 @@ int main(){
 }
 
 void read_line(char *a, int n){
-    char ch;
+    int ch;
     char *p = a;
 
     while (isspace(ch = getchar())) {

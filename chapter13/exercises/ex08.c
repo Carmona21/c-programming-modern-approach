@@ -12,7 +12,7 @@
 #include <stdio.h>
 #include <string.h>
 
-#define N 15
+#define N 100
 
 int main(){
   char str[N];

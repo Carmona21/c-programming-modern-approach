@@ -8,8 +8,10 @@
 #include <stdio.h>
 #include <string.h>
 
+#define N 50
+
 int main(){
-  char str1[9], str2[8];
+  char str1[N], str2[N];
 
   strcpy (str1, "Computer");
   strcpy (str2, "science");

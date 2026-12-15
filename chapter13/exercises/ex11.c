@@ -30,7 +30,7 @@ int main(){
 void get_extension(const char *file_name, char *extension) {
     const char *p = file_name + strlen(file_name);
 
-    while (p >= file_name && *p != '.') {
+    while (p > file_name && *p != '.') {
         p--;
     }
 

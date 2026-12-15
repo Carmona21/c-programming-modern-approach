@@ -32,6 +32,8 @@ int main(){
 char *duplicate(const char *p){
   char *q = malloc(strlen(p) + 1);
 
+  if (q == NULL) return NULL;
+
   strcpy(q,p);
 
   return q;
