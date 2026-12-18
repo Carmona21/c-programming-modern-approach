@@ -18,6 +18,6 @@ The purpose of this project is to build a rock-solid foundation in low-level pro
 - [x] Chapter 11: Pointers
 - [x] Chapter 12: Pointers and Arrays
 - [x] Chapter 13: String
-- [ ] Chapter 14: The preprocessor
+- [x] Chapter 14: The preprocessor
 - [ ] Chapter 15: Writing large programs
 - [ ] Chapter 16: Structure, unions, and enumertations
